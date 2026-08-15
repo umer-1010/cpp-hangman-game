@@ -1,0 +1,39 @@
+# Compiled output
+*.exe
+*.out
+*.o
+*.obj
+a.out
+
+# Debug info
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+
+# MSVC directories
+Debug/
+Release/
+x64/
+x86/
+.vs/
+
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
